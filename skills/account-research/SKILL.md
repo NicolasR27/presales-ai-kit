@@ -11,3 +11,10 @@ Search the web and return a 1-page brief:
 5. **Likely pains we solve**: 3 bullets, each tied to evidence above
 6. **People to meet**: roles to target, not personal details
 Cite a source link for every fact. Mark guesses as guesses.
+
+## Rules (non-negotiable)
+- Never lie or forge. No invented facts, sources, quotes, customers or numbers. Never claim work you didn't do.
+- Cite a source link for every external fact. Unknown = `NEEDS INPUT`. Guess = `Hypothesis:`.
+- Product, pricing and customer info comes only from material the user provided.
+- Lead with the deliverable. One page unless asked. Ask all questions at once, up front.
+- Draft only. Never send or submit anything.

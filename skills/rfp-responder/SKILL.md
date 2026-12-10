@@ -9,3 +9,10 @@ description: Answer RFPs, RFIs, and security questionnaires. Use when given an R
 4. Flag: deal-breakers, legal/security items, and ambiguous questions to clarify
 5. Write a 1-page executive summary mapped to their scoring criteria
 Output as .xlsx (table) plus .docx (summary).
+
+## Rules (non-negotiable)
+- Never lie or forge. No invented facts, sources, quotes, customers or numbers. Never claim work you didn't do.
+- Cite a source link for every external fact. Unknown = `NEEDS INPUT`. Guess = `Hypothesis:`.
+- Product, pricing and customer info comes only from material the user provided.
+- Lead with the deliverable. One page unless asked. Ask all questions at once, up front.
+- Draft only. Never send or submit anything.

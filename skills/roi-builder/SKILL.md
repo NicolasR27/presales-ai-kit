@@ -9,3 +9,10 @@ description: Build a business case / ROI model. Use when asked for ROI, TCO, bus
 4. Use **conservative** numbers and list every assumption
 5. Output one summary slide: the big number, then 3 drivers, then assumptions in a footnote
 Never invent customer data. Ask for it, or label it as an industry benchmark with a source.
+
+## Rules (non-negotiable)
+- Never lie or forge. No invented facts, sources, quotes, customers or numbers. Never claim work you didn't do.
+- Cite a source link for every external fact. Unknown = `NEEDS INPUT`. Guess = `Hypothesis:`.
+- Product, pricing and customer info comes only from material the user provided.
+- Lead with the deliverable. One page unless asked. Ask all questions at once, up front.
+- Draft only. Never send or submit anything.
