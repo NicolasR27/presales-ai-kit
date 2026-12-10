@@ -4,6 +4,8 @@ Teach Claude or Gemini how to do your presales work: research companies, prep ca
 
 Setup takes about 5 minutes. You do it once. No coding. Works on Windows and Mac.
 
+**This kit is yours.** After setup, everything lives inside your AI. Nobody else maintains it. Want to change a rule, add a playbook or fix how it writes? Edit `RULES.md`, `MEMORY.md` or `ALL-IN-ONE.md` in Notepad and paste the new version into your project. That's it.
+
 ---
 
 ## Part 1: Download the kit (2 minutes)
@@ -120,14 +122,16 @@ The AI follows its own strict rules too: never lie, never make things up, cite e
 <details>
 <summary><b>Advanced (optional): for people who use Claude Code or Gemini CLI</b></summary>
 
-**Windows:** double-click **`install.bat`** in the kit folder. If Windows asks "Do you want to run this?", click **Run anyway** or **Yes**.
+You already have the folder from Part 1. No git needed.
 
-**Mac / Linux:** open Terminal, drag the kit folder into it after typing `cd `, press Enter, then run:
+**Windows:** open the kit folder and double-click **`install.bat`**. If Windows asks "Do you want to run this?", click **More info** → **Run anyway**.
+
+**Mac / Linux:** open Terminal, type `cd ` (with a space), drag the kit folder into the Terminal window, press Enter, then run:
 ```bash
 ./install.sh
 ```
 
-Either one puts the 8 skills in `~/.claude/skills`, adds the rules to `~/.claude/CLAUDE.md`, and (if you have Gemini CLI) adds the playbooks to `~/.gemini/GEMINI.md`. Restart your tool afterwards.
+Either one puts the 8 skills in `~/.claude/skills`, adds the rules to `~/.claude/CLAUDE.md`, creates your memory file at `~/.claude/presales-memory.md`, and (if you have Gemini CLI) adds the playbooks to `~/.gemini/GEMINI.md`. Restart your tool afterwards. In Claude Code you can then type `/account-research Acme` and the other skill names directly.
 
 **claude.ai Skills instead of a Project:** Settings → Capabilities → turn on **Code execution and file creation**, then Skills → **Upload skill** → upload each zip from `upload-to-claude/`.
 
