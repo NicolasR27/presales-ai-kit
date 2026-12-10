@@ -51,11 +51,13 @@ Stuck? Type: `How do I use you?`
 
 ---
 
-## 3 rules
+## 3 rules for you
 
 1. **Give it your stuff.** Attach product docs, pricing, past wins. It only knows what you give it.
 2. **Read before you send.** It writes drafts. You make the final call.
 3. **No secret data** in tools your company hasn't approved.
+
+The AI follows its own strict rules too. See [RULES.md](RULES.md). They're already included in the cheat sheet.
 
 ---
 
