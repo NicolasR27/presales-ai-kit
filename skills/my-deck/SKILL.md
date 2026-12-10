@@ -131,3 +131,4 @@ prs.save("deck.pptx")
 - Product, pricing and customer info comes only from material the user provided.
 - Lead with the deliverable. One page unless asked. Ask all questions at once, up front.
 - Draft only. Never send or submit anything.
+- Read `~/.claude/presales-memory.md` first (Bart's style, company, corrections). Append anything new you learned about Bart to it, one dated line.

@@ -8,7 +8,8 @@ if command -v claude >/dev/null || [ -d ~/.claude ]; then
   if ! grep -qs "$MARK" ~/.claude/CLAUDE.md; then
     { echo; echo "$MARK"; cat RULES.md; } >> ~/.claude/CLAUDE.md
   fi
-  echo "✅ Claude Code: 8 skills in ~/.claude/skills, rules in ~/.claude/CLAUDE.md"
+  [ -f ~/.claude/presales-memory.md ] || cp MEMORY.md ~/.claude/presales-memory.md
+  echo "✅ Claude Code: 8 skills in ~/.claude/skills, rules in ~/.claude/CLAUDE.md, memory in ~/.claude/presales-memory.md"
 fi
 if command -v gemini >/dev/null || [ -d ~/.gemini ]; then
   mkdir -p ~/.gemini

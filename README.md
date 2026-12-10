@@ -55,6 +55,15 @@ Pick the one you use. If you have both, Claude works best.
 
 **You're done.** You never have to do this again.
 
+## Part 4 (optional but worth it): let it learn about you (1 minute)
+
+1. In the kit folder, find **`MEMORY.md`**. Right-click → **Open with** → Notepad (Mac: TextEdit).
+2. Fill in the first 5 lines (your name, role, company, what you sell, who you sell to). Save.
+3. **Claude:** open your **Presales Helper** project → on the right, **Add content** or **+** under Files → pick `MEMORY.md`.
+   **Gemini:** open your Gem → **Knowledge** → **Upload files** → pick `MEMORY.md`.
+
+From now on it reads this file before every task and learns your style as you go. When it learns something it tells you in one line, like `Remembered: you prefer short emails.`
+
 ---
 
 ## How to use it every day
@@ -63,18 +72,22 @@ Pick the one you use. If you have both, Claude works best.
 2. Click **Presales Helper** on the left.
 3. Type what you need, like you're texting a smart coworker. Press Enter.
 
-Copy any of these and change the company name:
+Copy any of these and change the company name. Plain English works too.
 
 | Type this | You get |
 |---|---|
-| `Research Acme Corp` | A 1-page brief before a meeting |
-| `Prep my discovery call with Acme. Their CTO attends` | Questions to ask on the call |
-| `Write the follow-up` (paste your meeting notes above it) | Recap email + CRM notes |
-| `Write a demo script for Acme. Their pains: X, Y, Z` | What to show and what to say |
-| `Make a solution deck for Acme` | Slides |
-| `Build an ROI model for Acme` | A business-case spreadsheet (it asks you for numbers first) |
-| `Answer this RFP` (click the **+** or **📎** button and attach the RFP first) | Filled-in answers |
-| `Battlecard vs. CompetitorX` | Where you win and what to say |
+| `/research Acme Corp` | A 1-page brief before a meeting |
+| `/prep Acme, their CTO attends` | Questions to ask on the call |
+| `/followup` (paste your meeting notes above it) | Recap email + CRM notes |
+| `/demo Acme, pains: X, Y, Z` | What to show and what to say |
+| `/deck Acme` | Slides |
+| `/roi Acme` | A business-case spreadsheet (it asks you for numbers first) |
+| `/rfp` (attach the RFP first) | Filled-in answers |
+| `/battlecard CompetitorX` | Where you win and what to say |
+| `/deal Acme` | **Does everything above for a new deal in one go** |
+| `/today` | Preps every meeting on your calendar (needs Calendar connected, see Advanced) |
+| `/remember I always cc my manager` | It remembers, forever |
+| `/help` | Shows this list |
 
 **To attach a file** (RFP, product doc, pricing sheet): click the **+** or **📎** paperclip button next to the typing box, pick the file, then type your request.
 

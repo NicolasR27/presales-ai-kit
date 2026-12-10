@@ -14,7 +14,9 @@ if ((Get-Command claude -ErrorAction SilentlyContinue) -or (Test-Path $claude)) 
     Add-Content -Path $f -Value "`n$mark"
     Get-Content RULES.md | Add-Content -Path $f
   }
-  Write-Host "OK  Claude Code: 8 skills in $claude\skills, rules in $f"
+  $m = Join-Path $claude "presales-memory.md"
+  if (-not (Test-Path $m)) { Copy-Item MEMORY.md $m }
+  Write-Host "OK  Claude Code: 8 skills in $claude\skills, rules in $f, memory in $m"
 }
 if ((Get-Command gemini -ErrorAction SilentlyContinue) -or (Test-Path $gemini)) {
   New-Item -ItemType Directory -Force -Path $gemini | Out-Null
