@@ -1,6 +1,6 @@
-# Memory: about Bart
+# Saved context
 
-The AI reads this before every task and adds to it after. Bart: fill in what you can. Blank is fine, it will learn.
+The AI reads this before every task and adds to it after, so you never repeat yourself. Fill in what you can. Blank is fine, it fills in as you work.
 
 ## Bart
 - Name: Bart
@@ -27,5 +27,5 @@ The AI reads this before every task and adds to it after. Bart: fill in what you
 ## Corrections (never repeat these)
 -
 
-## Log (one dated line per thing learned)
+## Log (one dated line per thing saved)
 -

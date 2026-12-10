@@ -14,7 +14,7 @@ Tick these off. Each one is explained in detail below.
 - [ ] **2.** Unzip it in your Downloads folder
 - [ ] **3.** Open `ALL-IN-ONE.md` in Notepad, select all, copy
 - [ ] **4.** Paste it into a Claude Project or a Gemini Gem called **Presales Helper**
-- [ ] **5.** Fill in 5 lines of `MEMORY.md` and upload it to the same project
+- [ ] **5.** Fill in 5 lines of `MEMORY.md` and upload it to the same project (so it keeps your context)
 - [ ] **6.** Type `/help` in the project. If you see a list of commands, you're done.
 
 Total: about 5 minutes. After step 6 you never touch the folder again unless you want to change something.
@@ -91,14 +91,14 @@ Pick the one you use. If you have both, Claude works best.
 
 **Check:** the Instructions box shows a long text starting with `# Presales Assistant`. Not empty, not just one line.
 
-## Part 4 (optional but worth it): let it learn about you (1 minute)
+## Part 4 (optional but worth it): save your context so you never repeat yourself (1 minute)
 
 1. In the kit folder, find **`MEMORY.md`**. Right-click → **Open with** → Notepad (Mac: TextEdit).
 2. Fill in the first 5 lines (your name, role, company, what you sell, who you sell to). Save.
 3. **Claude:** open your **Presales Helper** project → on the right, **Add content** or **+** under Files → pick `MEMORY.md`.
    **Gemini:** open your Gem → **Knowledge** → **Upload files** → pick `MEMORY.md`.
 
-From now on it reads this file before every task and learns your style as you go. When it learns something it tells you in one line, like `Remembered: you prefer short emails.`
+From now on it reads this file before every task, so every new chat already knows your company, products and how you like things written. When it saves something new it tells you in one line, like `Saved: you prefer short emails.`
 
 ## Part 5: Test that it worked (30 seconds)
 
@@ -131,7 +131,7 @@ Copy any of these and change the company name. Plain English works too.
 | `/battlecard CompetitorX` | Where you win and what to say |
 | `/deal Acme` | **Does everything above for a new deal in one go** |
 | `/today` | Preps every meeting on your calendar (needs Calendar connected, see Advanced) |
-| `/remember I always cc my manager` | It remembers, forever |
+| `/remember I always cc my manager` | Saved for every future chat |
 | `/help` | Shows this list |
 
 **To attach a file** (RFP, product doc, pricing sheet): click the **+** or **📎** paperclip button next to the typing box, pick the file, then type your request.
