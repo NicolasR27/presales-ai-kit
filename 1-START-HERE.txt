@@ -6,18 +6,48 @@ Setup takes about 5 minutes. You do it once. No coding. Works on Windows and Mac
 
 **This kit is yours.** After setup, everything lives inside your AI. Nobody else maintains it. Want to change a rule, add a playbook or fix how it writes? Edit `RULES.md`, `MEMORY.md` or `ALL-IN-ONE.md` in Notepad and paste the new version into your project. That's it.
 
+## The whole thing, start to finish
+
+Tick these off. Each one is explained in detail below.
+
+[ ] **1.** Download the kit (green **Code** button → **Download ZIP**)
+[ ] **2.** Unzip it in your Downloads folder
+[ ] **3.** Open `ALL-IN-ONE.md` in Notepad, select all, copy
+[ ] **4.** Paste it into a Claude Project or a Gemini Gem called **Presales Helper**
+[ ] **5.** Fill in 5 lines of `MEMORY.md` and upload it to the same project
+[ ] **6.** Type `/help` in the project. If you see a list of commands, you're done.
+
+Total: about 5 minutes. After step 6 you never touch the folder again unless you want to change something.
+
 ---
 
 ## Part 1: Download the kit (2 minutes)
 
+### If you were sent a link to this page
+
 1. Scroll to the top of this page.
-2. Click the green **`<> Code`** button.
-3. Click **Download ZIP**. It saves to your **Downloads** folder.
-4. Open your **Downloads** folder.
-5. Find **`presales-ai-kit-master.zip`**.
-6. **Windows:** right-click it → **Extract All...** → **Extract**.
-   **Mac:** double-click it.
-7. A new folder called **`presales-ai-kit-master`** appears. Open it.
+2. Click the green **`<> Code`** button (right side, above the file list).
+3. Click **Download ZIP** at the bottom of the little menu.
+4. Your browser downloads a file. Where it goes:
+   - **Chrome / Edge:** a download bar or icon appears top-right. It's in your **Downloads** folder.
+   - **Safari (Mac):** it goes to **Downloads** and usually unzips itself.
+   - If the browser asks "Keep or Discard?", click **Keep**. It's a plain folder of text files.
+5. Open your **Downloads** folder (Windows: press **Windows key + E**, click **Downloads**. Mac: click **Finder**, then **Downloads**).
+6. Find **`presales-ai-kit-master.zip`**.
+7. **Windows:** right-click it → **Extract All...** → **Extract**.
+   **Mac:** double-click it (if Safari already unzipped it, skip this).
+8. A folder called **`presales-ai-kit-master`** appears. Open it. You should see files like `ALL-IN-ONE.md`, `MEMORY.md`, `RULES.md` and a `skills` folder.
+
+### If someone emailed or messaged you the ZIP instead
+
+1. Click the attachment and save it (**Download** or **Save as**). Put it in **Downloads**.
+2. Continue from step 5 above.
+
+### If you're on a work laptop and the download is blocked
+
+Ask IT to allow `github.com`, or ask whoever sent you here to email you the ZIP. Nothing in the kit installs software. It's text files only.
+
+**Check:** you can see `ALL-IN-ONE.md` in an open folder. If yes, go to Part 2.
 
 ## Part 2: Copy the cheat sheet (1 minute)
 
@@ -28,6 +58,8 @@ Setup takes about 5 minutes. You do it once. No coding. Works on Windows and Mac
 4. Press **Ctrl + A** (Mac: **Cmd + A**). All the text turns blue.
 5. Press **Ctrl + C** (Mac: **Cmd + C**). It's copied.
 6. Leave Notepad open in case you need to copy again.
+
+**Check:** the text you selected started with `# Presales Assistant`. If yes, go to Part 3.
 
 ## Part 3: Paste it into your AI (2 minutes)
 
@@ -57,6 +89,8 @@ Pick the one you use. If you have both, Claude works best.
 
 **You're done.** You never have to do this again.
 
+**Check:** the Instructions box shows a long text starting with `# Presales Assistant`. Not empty, not just one line.
+
 ## Part 4 (optional but worth it): let it learn about you (1 minute)
 
 1. In the kit folder, find **`MEMORY.md`**. Right-click → **Open with** → Notepad (Mac: TextEdit).
@@ -65,6 +99,15 @@ Pick the one you use. If you have both, Claude works best.
    **Gemini:** open your Gem → **Knowledge** → **Upload files** → pick `MEMORY.md`.
 
 From now on it reads this file before every task and learns your style as you go. When it learns something it tells you in one line, like `Remembered: you prefer short emails.`
+
+## Part 5: Test that it worked (30 seconds)
+
+1. Open your **Presales Helper** project or Gem.
+2. Type `/help` and press Enter.
+3. **Pass:** it shows a list of commands like `/research`, `/prep`, `/deal`.
+   **Fail:** it answers something generic like "How can I help?". The paste didn't land. Go back to Part 2, copy again, and in Part 3 make sure you clicked **Save**.
+4. Now try a real one: `/research` followed by a company you know. You should get a one-page brief with source links on every fact. If a fact has no link, the rules weren't pasted. Redo Part 2 and 3.
+
 
 ---
 
@@ -111,6 +154,9 @@ The AI follows its own strict rules too: never lie, never make things up, cite e
 
 | Problem | Fix |
 |---|---|
+| I can't find the downloaded ZIP | Press **Ctrl + J** in Chrome or Edge to see downloads. Click **Show in folder**. |
+| Windows says the ZIP "may be unsafe" | It's text files only. Click **Keep** or **More info** → **Run anyway**. |
+| The folder only has one file inside, or files end in `.txt` instead of `.md` | The ZIP wasn't fully extracted. Right-click the ZIP again → **Extract All...**. |
 | I don't see **Projects** in Claude | Projects need a paid Claude plan. Use Gemini instead, or ask your manager. |
 | I don't see **Gems** in Gemini | Click the **☰** menu top-left. Gems is near the bottom. |
 | The paste looks cut off | Go back to Notepad, press Ctrl + A then Ctrl + C again, then paste again. |
