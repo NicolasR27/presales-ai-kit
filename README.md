@@ -2,50 +2,81 @@
 
 Teach Claude or Gemini how to do your presales work: research companies, prep calls, write demo scripts, build decks and ROI models, answer RFPs, write follow-ups.
 
-Setup takes 3 minutes. You do it once.
+Setup takes about 5 minutes. You do it once. No coding. Works on Windows and Mac.
 
 ---
 
-## Step 1: Get the kit
+## Part 1: Download the kit (2 minutes)
 
-Click the green **Code** button at the top of this page, then **Download ZIP**. Unzip it.
+1. Scroll to the top of this page.
+2. Click the green **`<> Code`** button.
+3. Click **Download ZIP**. It saves to your **Downloads** folder.
+4. Open your **Downloads** folder.
+5. Find **`presales-ai-kit-master.zip`**.
+6. **Windows:** right-click it → **Extract All...** → **Extract**.
+   **Mac:** double-click it.
+7. A new folder called **`presales-ai-kit-master`** appears. Open it.
 
-## Step 2: Copy the cheat sheet
+## Part 2: Copy the cheat sheet (1 minute)
 
-1. Open the file **`ALL-IN-ONE.md`** (any text editor works)
-2. Select all (**Ctrl+A** / **Cmd+A**)
-3. Copy (**Ctrl+C** / **Cmd+C**)
+1. Inside the folder, find the file **`ALL-IN-ONE.md`**.
+2. **Windows:** right-click it → **Open with** → **Notepad**.
+   **Mac:** right-click it → **Open With** → **TextEdit**.
+3. Click anywhere inside the text.
+4. Press **Ctrl + A** (Mac: **Cmd + A**). All the text turns blue.
+5. Press **Ctrl + C** (Mac: **Cmd + C**). It's copied.
+6. Leave Notepad open in case you need to copy again.
 
-## Step 3: Paste it into your AI
+## Part 3: Paste it into your AI (2 minutes)
 
-**Using Claude?**
-1. Go to [claude.ai](https://claude.ai) → **Projects** → **New project**
-2. Name it `Presales Helper`
-3. Click **Instructions** → paste → **Save**
+Pick the one you use. If you have both, Claude works best.
 
-**Using Gemini?**
-1. Go to [gemini.google.com](https://gemini.google.com) → **Gems** → **New Gem**
-2. Name it `Presales Helper`
-3. Click the **Instructions** box → paste → **Save**
+### If you use Claude
 
-Done.
+1. Open your web browser and go to **https://claude.ai**. Log in.
+2. On the left side, click **Projects**.
+3. Click the **+ New project** button.
+4. In the name box, type: **Presales Helper**
+5. Click **Create project**.
+6. On the right side, find the box that says **Instructions** (or "Set project instructions"). Click it.
+7. Click inside the big empty text box.
+8. Press **Ctrl + V** (Mac: **Cmd + V**). The whole cheat sheet pastes in.
+9. Click **Save**.
+
+### If you use Gemini
+
+1. Open your web browser and go to **https://gemini.google.com**. Log in.
+2. On the left side, click **Gems** (the diamond icon). If you don't see it, click the **☰** menu first.
+3. Click **+ New Gem**.
+4. In the **Name** box, type: **Presales Helper**
+5. Click inside the big **Instructions** box.
+6. Press **Ctrl + V** (Mac: **Cmd + V**). The whole cheat sheet pastes in.
+7. Click **Save**.
+
+**You're done.** You never have to do this again.
 
 ---
 
-## How to use it
+## How to use it every day
 
-Open your `Presales Helper` project or Gem and type what you need. Swap in your own company names.
+1. Go to claude.ai or gemini.google.com.
+2. Click **Presales Helper** on the left.
+3. Type what you need, like you're texting a smart coworker. Press Enter.
+
+Copy any of these and change the company name:
 
 | Type this | You get |
 |---|---|
-| `Research Acme Corp` | 1-page brief before a meeting |
-| `Prep my discovery call with Acme. Their CTO attends` | Questions to ask |
-| `Write the follow-up` (paste your meeting notes first) | Recap email + CRM notes |
-| `Write a demo script for Acme. Their pains: X, Y, Z` | What to show and say |
+| `Research Acme Corp` | A 1-page brief before a meeting |
+| `Prep my discovery call with Acme. Their CTO attends` | Questions to ask on the call |
+| `Write the follow-up` (paste your meeting notes above it) | Recap email + CRM notes |
+| `Write a demo script for Acme. Their pains: X, Y, Z` | What to show and what to say |
 | `Make a solution deck for Acme` | Slides |
-| `Build an ROI model for Acme` | A business-case spreadsheet (it asks you for numbers) |
-| `Answer this RFP` (attach the RFP + your product docs) | Filled-in answers |
+| `Build an ROI model for Acme` | A business-case spreadsheet (it asks you for numbers first) |
+| `Answer this RFP` (click the **+** or **📎** button and attach the RFP first) | Filled-in answers |
 | `Battlecard vs. CompetitorX` | Where you win and what to say |
+
+**To attach a file** (RFP, product doc, pricing sheet): click the **+** or **📎** paperclip button next to the typing box, pick the file, then type your request.
 
 Stuck? Type: `How do I use you?`
 
@@ -57,30 +88,38 @@ Stuck? Type: `How do I use you?`
 2. **Read before you send.** It writes drafts. You make the final call.
 3. **No secret data** in tools your company hasn't approved.
 
-The AI follows its own strict rules too. See [RULES.md](RULES.md). They're already included in the cheat sheet.
+The AI follows its own strict rules too: never lie, never make things up, cite every fact. See [RULES.md](RULES.md). They're already inside the cheat sheet.
+
+---
+
+## Something not working?
+
+| Problem | Fix |
+|---|---|
+| I don't see **Projects** in Claude | Projects need a paid Claude plan. Use Gemini instead, or ask your manager. |
+| I don't see **Gems** in Gemini | Click the **☰** menu top-left. Gems is near the bottom. |
+| The paste looks cut off | Go back to Notepad, press Ctrl + A then Ctrl + C again, then paste again. |
+| It gives generic answers | Attach your product docs and tell it the customer's problems. More info in = better answers out. |
+| The file opens as a web page instead of text | Right-click **`ALL-IN-ONE.md`** → **Open with** → **Notepad** (Windows) or **TextEdit** (Mac). |
 
 ---
 
 <details>
-<summary><b>Advanced: install as real skills (Claude Code, Gemini CLI, claude.ai Skills)</b></summary>
+<summary><b>Advanced (optional): for people who use Claude Code or Gemini CLI</b></summary>
 
-**claude.ai Skills (instead of a Project)**
-Settings → Capabilities → turn on **Code execution and file creation**, then Skills → **Upload skill** → upload each zip from `upload-to-claude/`.
+**Windows:** double-click **`install.bat`** in the kit folder. If Windows asks "Do you want to run this?", click **Run anyway** or **Yes**.
 
-**Claude Code or Gemini CLI**
+**Mac / Linux:** open Terminal, drag the kit folder into it after typing `cd `, press Enter, then run:
 ```bash
-git clone https://github.com/NicolasR27/presales-ai-kit.git
-cd presales-ai-kit
 ./install.sh
 ```
-Restart your tool.
 
-**Connect your tools**
-Claude: Settings → **Connectors** → add Google Drive, Gmail, Calendar, your CRM.
-Gemini: turn on Google Workspace apps.
-Then you can say things like `Prep my next meeting from my calendar`.
+Either one puts the 8 skills in `~/.claude/skills`, adds the rules to `~/.claude/CLAUDE.md`, and (if you have Gemini CLI) adds the playbooks to `~/.gemini/GEMINI.md`. Restart your tool afterwards.
 
-**Brand your decks**
-Edit `skills/my-deck/SKILL.md` and set your colors, fonts and logo.
+**claude.ai Skills instead of a Project:** Settings → Capabilities → turn on **Code execution and file creation**, then Skills → **Upload skill** → upload each zip from `upload-to-claude/`.
+
+**Connect your tools:** Claude: Settings → **Connectors** → add Google Drive, Gmail, Calendar, your CRM. Gemini: turn on Google Workspace apps. Then you can say `Prep my next meeting from my calendar`.
+
+**Brand your decks:** edit `skills/my-deck/SKILL.md` and set your colors, fonts and logo.
 
 </details>
