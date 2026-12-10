@@ -1,6 +1,8 @@
 # Presales AI Kit
 
-Teach Claude or Gemini how to do your presales work: research companies, prep calls, write demo scripts, build decks and ROI models, answer RFPs, write follow-ups.
+Hand the boring parts of presales to Claude or Gemini. Googling a company before a call, writing the same discovery questions again, the recap email, the CRM notes, the first draft of a deck, the ROI spreadsheet, the 80-question RFP. You type one line, it does the busywork, you check it and send.
+
+It does not replace you. It replaces the hour before the meeting and the hour after.
 
 Setup takes about 5 minutes. You do it once. No coding. Works on Windows and Mac.
 
